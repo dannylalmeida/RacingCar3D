@@ -1,0 +1,774 @@
+# =========================
+# Track materials - FINAL (Academic Safe)
+# =========================
+
+newmtl conc2
+Ka 0.3 0.3 0.3
+Kd 1.0 1.0 1.0
+Ks 0.1 0.1 0.1
+Ns 32
+illum 2
+map_Kd ../textures/track/Concrete_Pavement_wjwjcis_2K_BaseColor.jpeg
+
+
+newmtl conc_plates_clever
+Ka 0.3 0.3 0.3
+Kd 1.0 1.0 1.0
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Industrial_betonHQ.png
+
+
+newmtl kerb_with_rubber
+Ka 0.3 0.3 0.3
+Kd 1.0 1.0 1.0
+Ks 0.05 0.05 0.05
+Ns 16
+illum 2
+map_Kd ../textures/track/monaco_curb12b.png
+
+
+newmtl black_tyre
+Ka 0.1 0.1 0.1
+Kd 0.4 0.4 0.4
+Ks 0.05 0.05 0.05
+Ns 12
+illum 2
+map_Kd ../textures/track/TireNew1BLACK.png
+
+
+newmtl red_tyre
+Ka 0.1 0.1 0.1
+Kd 0.4 0.4 0.4
+Ks 0.05 0.05 0.05
+Ns 12
+illum 2
+map_Kd ../textures/track/TireNew1BLACK.png
+
+
+newmtl trailer_base
+Ka 0.3 0.3 0.3
+Kd 1.0 1.0 1.0
+Ks 0.15 0.15 0.15
+Ns 32
+illum 2
+map_Kd ../textures/track/profiled sheet light gray.png
+
+
+newmtl red_metal_barrier
+Ka 0.3 0.3 0.3
+Kd 1.0 1.0 1.0
+Ks 0.4 0.4 0.4
+Ns 64
+illum 2
+map_Kd ../textures/track/profiled sheet orange.png
+
+
+newmtl material
+Ka 0.3 0.3 0.3
+Kd 1.0 1.0 1.0
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+
+newmtl Material
+Ka 0.3 0.3 0.3
+Kd 1.0 1.0 1.0
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Concrete_Pavement_wjwjcis_2K_BaseColor.jpeg
+
+
+newmtl Material_#3906
+Ka 0.25 0.25 0.25
+Kd 1.0 1.0 1.0
+Ks 0.2 0.2 0.2
+Ns 48
+illum 2
+map_Kd ../textures/track/RustyMetal.png
+
+
+newmtl Material_#3925
+Ka 0.3 0.3 0.3
+Kd 1.0 1.0 1.0
+Ks 0.05 0.05 0.05
+Ns 16
+illum 2
+map_Kd ../textures/track/Metal-Fence-PNG-Transparent.png
+
+# Auto-generated materials for missing usemtl entries
+
+newmtl 02_-_Default
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl 02_-_Default.001
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl 03_-_Default
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl BilbordZelezo
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl Body
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl Concrete
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Concrete_Patch_tlgmehog_1K_BaseColor2.png
+
+newmtl Cracks1
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl DW_glass
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/WhitePlastic.png
+
+newmtl DW_plastic
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl GROOVE_3
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Iron_cable_top
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl Ladder_Metallic
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl Lamp
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/WhitePlastic.png
+
+newmtl Lamp.001
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Lamp_transparent
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/WhitePlastic.png
+
+newmtl MB_Sprinter_2014
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Material_#12663
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Material_#12932
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Material_#4867
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Material_#4879
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Material_#5034
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Material_#5073
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Metal_Support_Metallic
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl None
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl None_Industrial_betonHQ_png
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Industrial_betonHQ.png
+
+newmtl None_lep_500_isolator_png
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl None_lep_500_steel_static_png
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Open_Valve_Metallic
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl Outlet_Pipe_Metallic
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl Pillar
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl Poster
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/LiderEarly22_21.png
+
+newmtl Semi_trailer.tga
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Semi_trailer.png
+
+newmtl TT_checker_512x512_UV_GRID
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl Tires
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/TireNew1BLACK.png
+
+newmtl Trees_Sheet
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Trees_Sheet_Diffuse.png
+
+newmtl Vertical_Tank_Metallic
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl armco_orange
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/profiled sheet light gray.png
+
+newmtl backside
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl bitumen_line
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/bitumen.png
+
+newmtl black_armco
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/profiled sheet light gray.png
+
+newmtl black_armco.001
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl blue_armco
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/profiled sheet light gray.png
+
+newmtl blue_tyre
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/TireNew1BLACK.png
+
+newmtl conc
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Concrete_Patch_tlgmehog_1K_BaseColor2.png
+
+newmtl conc_plates_darkgrey
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/gr.png
+
+newmtl conc_plates_grey
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/gr.png
+
+newmtl conc_plates_lightgrey
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/gr.png
+
+newmtl conc_t3
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl conc_t4
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl conc_t89_1
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl conc_t89_2
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl conc_t9
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl darkgrey_armc
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/gr.png
+
+newmtl decal_concrete_patch_1
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Concrete_Pavement_wjwjcis_2K_BaseColor.jpeg
+
+newmtl decal_concrete_patch_2
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl dust
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Industrial_betonHQ.png
+
+newmtl fence
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Metal-Fence-PNG-Transparent.png
+
+newmtl fence_pillar
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Metal-Fence-PNG-Transparent.png
+
+newmtl glass_lights
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/WhitePlastic.png
+
+newmtl grass_terrain
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/SuperGrass2.png
+
+newmtl green
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/SuperGrass2.png
+
+newmtl grey_armc
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/profiled sheet light gray.png
+
+newmtl interior
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl lamp_1
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/WhitePlastic.png
+
+newmtl lamp_2
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl lider_logo
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/lider_logoWhite.png
+
+newmtl marble_tiles
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Black_Marble_Tiles_tkogehsi_1K_BaseColor.jpeg
+
+newmtl matBaked_Drzac
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl matBaked_DrzacGrid
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/gr.png
+
+newmtl matBaked_Stub
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl mat_0
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl mat_1
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+
+newmtl mat_2
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl metal
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Metal-Fence-PNG-Transparent.png
+
+newmtl model_97.192__0
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Semi_trailer.png
+
+newmtl racetrack
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/CrackedAsph.png
+
+newmtl road_marking_lined
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Road_Marking_Line_vh2neie_2K_BaseColor.jpeg
+
+newmtl road_marking_plane
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/start_finish.ppm
+
+newmtl sign_lider
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Lider Sign 2K.jpeg
+
+newmtl skids
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/skidsnew.png
+
+newmtl trailer_big
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/flatbedtrailer_TrailerFlatBed_BaseColor.jpeg
+
+newmtl truck_blue
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/Semi_trailer.png
+
+newmtl wheel
+Ka 0.3 0.3 0.3
+Kd 0.600 0.600 0.600
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/TireNew1BLACK.png
+
+newmtl white_metal_barrier
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/profiled sheet orange.png
+
+newmtl white_tyre
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/TireNew1BLACK.png
+
+newmtl wire
+Ka 0.3 0.3 0.3
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 24
+illum 2
+map_Kd ../textures/track/provoda.png

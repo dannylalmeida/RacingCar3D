@@ -1,0 +1,60 @@
+# =========================
+# Car materials
+# =========================
+
+newmtl CarBody
+Ka 0.2 0.2 0.2
+Kd 1.0 1.0 1.0
+Ks 0.3 0.3 0.3
+Ns 64.0
+illum 2
+map_Kd ../textures/car/Body_Base_Color.png
+map_Bump ../textures/car/Body_Normal_OpenGL.png
+map_Pm ../textures/car/Body_Metallic.png
+map_Pr ../textures/car/Body_Roughness.png
+
+
+newmtl Tires
+Ka 0.1 0.1 0.1
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 16.0
+illum 2
+map_Kd ../textures/car/Tire_Base_Color.png
+map_Bump ../textures/car/Tire_Normal_OpenGL.png
+map_Pm ../textures/car/Tire_Metallic.png
+map_Pr ../textures/car/Tire_Roughness.png
+
+
+newmtl Glass
+Ka 0.05 0.05 0.05
+Kd 0.3 0.3 0.3
+Ks 0.8 0.8 0.8
+Ns 96.0
+illum 2
+map_Kd ../textures/car/Glass_Base_Color.png
+map_Pm ../textures/car/Body_Metallic.png
+map_Pr ../textures/car/Body_Roughness.png
+
+# Aliases for OBJ material names
+newmtl Body
+Ka 0.2 0.2 0.2
+Kd 1.0 1.0 1.0
+Ks 0.3 0.3 0.3
+Ns 64.0
+illum 2
+map_Kd ../textures/car/Body_Base_Color.png
+map_Bump ../textures/car/Body_Normal_OpenGL.png
+map_Pm ../textures/car/Body_Metallic.png
+map_Pr ../textures/car/Body_Roughness.png
+
+newmtl Tire
+Ka 0.1 0.1 0.1
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 16.0
+illum 2
+map_Kd ../textures/car/Tire_Base_Color.png
+map_Bump ../textures/car/Tire_Normal_OpenGL.png
+map_Pm ../textures/car/Tire_Metallic.png
+map_Pr ../textures/car/Tire_Roughness.png
