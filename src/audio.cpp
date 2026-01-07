@@ -64,7 +64,13 @@ bool AudioManager::init() {
         engineSoundName = "engine";
         loadedFiles = true;
     }
-    if (loadSound("collision", "assets/audio/collision.wav")) {
+    if (loadSound("collision", "assets/audio/crashSound.wav")) {
+        loadedFiles = true;
+    }
+    if (loadSound("ignition", "assets/audio/carIgnition.wav")) {
+        loadedFiles = true;
+    }
+    if (loadSound("driving", "assets/audio/bmwSoundDriving.wav")) {
         loadedFiles = true;
     }
     if (loadSound("gearshift", "assets/audio/gearshift.wav")) {
@@ -73,7 +79,7 @@ bool AudioManager::init() {
     if (loadSound("finish", "assets/audio/finish.wav")) {
         loadedFiles = true;
     }
-    if (loadSound("background", "assets/audio/background.wav")) {
+    if (loadSound("background", "assets/audio/music.wav")) {
         backgroundMusicName = "background";
         loadedFiles = true;
     }
@@ -821,9 +827,40 @@ void AudioManager::playMenuSelectSound() {
     playSound("menu_select", 0.4f, false);
 }
 
+void AudioManager::playIgnitionSound() {
+    playSound("ignition", 0.6f, false);
+}
+
+bool AudioManager::isSoundPlaying(const std::string& name) const {
+#ifdef OPENAL_AVAILABLE
+    auto it = sounds.find(name);
+    if (it == sounds.end()) {
+        return false;
+    }
+    ALint state;
+    alGetSourcei(it->second.source, AL_SOURCE_STATE, &state);
+    return state == AL_PLAYING;
+#else
+    (void)name;
+    return false;
+#endif
+}
+
+void AudioManager::stopSoundAndRewind(const std::string& name) {
+#ifdef OPENAL_AVAILABLE
+    auto it = sounds.find(name);
+    if (it != sounds.end()) {
+        alSourceStop(it->second.source);
+        alSourceRewind(it->second.source);
+        it->second.isPlaying = false;
+    }
+#else
+    (void)name;
+#endif
+}
+
 void AudioManager::update(float deltaTime) {
     // Atualiza sons contínuos (como motor)
     // Esta função pode ser chamada no game loop para atualizar sons baseados em estado
     (void)deltaTime; // Evita warning de parâmetro não usado
 }
-

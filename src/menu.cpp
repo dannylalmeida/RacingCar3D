@@ -157,6 +157,9 @@ void Menu::render(MenuState state, int currentLap, int maxLaps, float elapsedTim
         case MenuState::OPCOES:
             renderOptionsMenu(recordsManager);
             break;
+        case MenuState::FINISHED:
+            renderFinishMenu(currentLap, maxLaps, elapsedTime);
+            break;
         case MenuState::JOGANDO:
             // Não renderiza nada quando jogando
             break;
@@ -188,6 +191,10 @@ bool Menu::handleInput(int key, int action, MenuState& currentState) {
         if (currentState == MenuState::PAUSE) {
             currentState = MenuState::JOGANDO;
             return true;
+        } else if (currentState == MenuState::FINISHED) {
+            currentState = MenuState::MENU_PRINCIPAL;
+            selectedIndex = 0;
+            return true;
         } else if (currentState == MenuState::OPCOES) {
             currentState = MenuState::MENU_PRINCIPAL;
             selectedIndex = 0;
@@ -204,6 +211,14 @@ bool Menu::handleInput(int key, int action, MenuState& currentState) {
     }
     
     // Navegação com setas
+    if (currentState == MenuState::FINISHED) {
+        if (key == GLFW_KEY_ENTER || key == GLFW_KEY_SPACE) {
+            currentState = MenuState::MENU_PRINCIPAL;
+            selectedIndex = 0;
+            return true;
+        }
+        return false;
+    }
     // NOTA: Como o renderQuad inverte Y (y alto = base da tela, y baixo = topo da tela),
     // e os itens são renderizados com startY - i*spacing:
     // - i=0: y alto → aparece na BASE da tela visualmente
@@ -995,6 +1010,52 @@ void Menu::renderPauseMenu(int currentLap, int maxLaps, float elapsedTime) {
         renderText(itemX, itemY + MENU_ITEM_HEIGHT/2 - MENU_TEXT_SIZE*0.7f/2, 
                    MENU_TEXT_SIZE * 0.7f, items[i], textColor);
     }
+}
+
+void Menu::renderFinishMenu(int currentLap, int maxLaps, float elapsedTime) {
+    float centerX = windowWidth / 2.0f;
+    float centerY = windowHeight / 2.0f;
+    float panelWidth = 520.0f;
+    float panelHeight = 260.0f;
+    float panelX = centerX - panelWidth / 2.0f;
+    float panelY = centerY - panelHeight / 2.0f;
+
+    glm::vec3 bgDark(0.02f, 0.04f, 0.08f);
+    glm::vec3 panelColor(0.1f, 0.15f, 0.22f);
+    glm::vec3 accentCyan(0.3f, 0.9f, 1.0f);
+    glm::vec3 accentGreen(0.2f, 0.9f, 0.5f);
+    glm::vec3 textNormal(0.8f, 0.9f, 1.0f);
+
+    // Fundo escurecido
+    renderQuad(0, 0, windowWidth, windowHeight, bgDark, 0.85f);
+
+    // Painel
+    renderQuad(panelX, panelY, panelWidth, panelHeight, panelColor, 0.98f);
+    renderQuad(panelX, panelY + panelHeight - 3.0f, panelWidth, 3.0f, accentCyan, 0.9f);
+
+    // Título
+    std::string title = "PARABENS!";
+    float titleSize = 44.0f;
+    float titleX = centerX - getTextWidth(titleSize, title) / 2.0f;
+    renderText(titleX, panelY + panelHeight - 70.0f, titleSize, title, accentGreen);
+
+    // Texto de conclusão
+    std::string line1 = "Completaste todas as " + std::to_string(maxLaps) + " voltas";
+    float line1Size = 24.0f;
+    float line1X = centerX - getTextWidth(line1Size, line1) / 2.0f;
+    renderText(line1X, panelY + panelHeight - 120.0f, line1Size, line1, textNormal);
+
+    std::stringstream tt;
+    tt << "Tempo total: " << std::fixed << std::setprecision(1) << elapsedTime << "s";
+    std::string line2 = tt.str();
+    float line2Size = 24.0f;
+    float line2X = centerX - getTextWidth(line2Size, line2) / 2.0f;
+    renderText(line2X, panelY + panelHeight - 160.0f, line2Size, line2, textNormal);
+
+    std::string hint = "ENTER para voltar ao menu";
+    float hintSize = 20.0f;
+    float hintX = centerX - getTextWidth(hintSize, hint) / 2.0f;
+    renderText(hintX, panelY + 30.0f, hintSize, hint, accentCyan);
 }
 
 void Menu::renderOptionsMenu(void* recordsManager) {

@@ -10,7 +10,8 @@ enum class MenuState {
     MENU_PRINCIPAL,  // Menu principal (início)
     JOGANDO,         // Jogo em execução
     PAUSE,           // Jogo pausado (menu de pause)
-    OPCOES           // Menu de opções
+    OPCOES,          // Menu de opções
+    FINISHED         // Corrida terminada
 };
 
 /**
@@ -164,10 +165,14 @@ private:
      * Renderiza menu de pause
      */
     void renderPauseMenu(int currentLap, int maxLaps, float elapsedTime);
+
+    /**
+     * Renderiza menu de corrida terminada
+     */
+    void renderFinishMenu(int currentLap, int maxLaps, float elapsedTime);
     
     /**
      * Renderiza menu de opções
      */
     void renderOptionsMenu(void* recordsManager = nullptr);
 };
-

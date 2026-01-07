@@ -492,11 +492,15 @@ void key_callback(GLFWwindow* window, int key, int scancode, int action, int mod
     
     if (g_menu && (g_menuState == MenuState::MENU_PRINCIPAL || 
                    g_menuState == MenuState::PAUSE || 
-                   g_menuState == MenuState::OPCOES)) {
-        if (key == GLFW_KEY_ESCAPE && action == GLFW_PRESS && g_menuState == MenuState::MENU_PRINCIPAL) {
-            glfwSetWindowShouldClose(window, true);
-            return;
+                   g_menuState == MenuState::OPCOES ||
+                   g_menuState == MenuState::FINISHED)) {
+        if (key == GLFW_KEY_ESCAPE && action == GLFW_PRESS) {
+            if (g_menuState == MenuState::MENU_PRINCIPAL || g_menuState == MenuState::FINISHED) {
+                glfwSetWindowShouldClose(window, true);
+                return;
+            }
         }
+        MenuState prevState = g_menuState;
         bool handled = g_menu->handleInput(key, action, g_menuState);
         // Se handleInput retornou false, pode ser que o usuário quer sair
         if (!handled && g_menuState == MenuState::MENU_PRINCIPAL && g_menu) {
@@ -550,6 +554,12 @@ void key_callback(GLFWwindow* window, int key, int scancode, int action, int mod
                     g_menu->resetSelection();
                     // Se estava no menu principal, inicializa o jogo
                     // (o pause não reinicia automaticamente)
+                }
+                if (g_audioManager) {
+                    if (prevState == MenuState::MENU_PRINCIPAL) {
+                        g_audioManager->playIgnitionSound();
+                    }
+                    g_audioManager->playBackgroundMusic();
                 }
             }
             
@@ -929,7 +939,16 @@ void update(float deltaTime) {
     // ========================================================================
     
     if (g_menuState == MenuState::MENU_PRINCIPAL || g_menuState == MenuState::OPCOES) {
+        if (g_audioManager) {
+            g_audioManager->playBackgroundMusic();
+        }
         // No menu principal ou opções, não atualiza nada do jogo
+        return;
+    }
+    if (g_menuState == MenuState::FINISHED) {
+        if (g_audioManager) {
+            g_audioManager->pauseSound("background");
+        }
         return;
     }
     
@@ -937,7 +956,7 @@ void update(float deltaTime) {
         // Quando pausado, pausa o som do motor e música de fundo
         if (g_audioManager) {
             g_audioManager->pauseSound("engine");
-            g_audioManager->pauseSound("background");
+            g_audioManager->playBackgroundMusic();
         }
         // Quando pausado, apenas atualiza efeitos visuais (partículas, screen shake)
         // mas não atualiza física do carro ou estado do jogo
@@ -970,6 +989,9 @@ void update(float deltaTime) {
     // Retoma música de fundo e motor quando volta ao jogo
     if (g_audioManager) {
         g_audioManager->resumeSound("background");
+        if (!g_audioManager->isSoundPlaying("background")) {
+            g_audioManager->playBackgroundMusic();
+        }
     }
     
     // Atualiza estado do jogo
@@ -1087,11 +1109,20 @@ void update(float deltaTime) {
         }
         g_car->setPosition(carPos);
         
-        // Atualiza som do motor baseado na velocidade (só toca quando está andando)
+        // Atualiza sons do carro baseado na velocidade
         if (g_audioManager && g_car) {
             float currentSpeed = std::abs(g_car->getSpeed());
             float maxSpeed = kBaseMaxSpeed * kGearFactors[kMaxGear - 1]; // Velocidade máxima na última marcha
-            g_audioManager->playEngineSound(currentSpeed, maxSpeed);
+            const float kDrivingMinSpeed = 0.5f;
+            bool ignitionPlaying = g_audioManager->isSoundPlaying("ignition");
+            if (!ignitionPlaying && currentSpeed > kDrivingMinSpeed) {
+                g_audioManager->playSound("driving", 0.6f, true);
+            } else if (currentSpeed <= kDrivingMinSpeed) {
+                g_audioManager->stopSoundAndRewind("driving");
+            }
+            if (!g_audioManager->isSoundPlaying("driving")) {
+                g_audioManager->playEngineSound(currentSpeed, maxSpeed);
+            }
         }
         
         // Detecta travagem e toca som
@@ -1127,6 +1158,14 @@ void update(float deltaTime) {
                         g_recordsManager->checkAndUpdateRecord(totalTime, completedLaps);
                         std::cout << "Recorde verificado para " << completedLaps << " voltas: " 
                                   << totalTime << "s" << std::endl;
+                    }
+                    g_menuState = MenuState::FINISHED;
+                    g_gamePaused = true;
+                    if (g_car) {
+                        g_car->stop();
+                    }
+                    if (g_audioManager) {
+                        g_audioManager->stopSoundAndRewind("driving");
                     }
                     std::cout << "CORRIDA TERMINADA! Melhor volta: " 
                               << g_gameState->getBestLapTime() << "s" << std::endl;
@@ -1418,7 +1457,7 @@ void render() {
         int maxLaps = g_gameState->getMaxLaps();
         float elapsedTime = g_gameState->getElapsedTime();
         float bestLapTime = g_gameState->getBestLapTime();
-        bool raceFinished = g_gameState->isRaceFinished();
+        bool raceFinished = g_gameState->isRaceFinished() && g_menuState == MenuState::JOGANDO;
         
         g_hud->render(speed, g_gear, currentLap, maxLaps, 
                      elapsedTime, bestLapTime, raceFinished);

@@ -47,6 +47,7 @@
     inline void alSourcef(ALuint, int, float) {}
     inline void alSourcePlay(ALuint) {}
     inline void alSourceStop(ALuint) {}
+    inline void alSourceRewind(ALuint) {}
     inline void alSourcePause(ALuint) {}
     inline void alGetSourcei(ALuint, int, int*) {}
     inline void alDeleteSources(int, ALuint*) {}
@@ -103,6 +104,9 @@ public:
     void playBrakeSound(); // Som de travagem/freio
     void playMenuNavigateSound(); // Som ao navegar no menu
     void playMenuSelectSound(); // Som ao selecionar no menu
+    void playIgnitionSound(); // Som de ignição do carro
+    bool isSoundPlaying(const std::string& name) const;
+    void stopSoundAndRewind(const std::string& name);
     
     // Atualização (para sons contínuos como motor)
     void update(float deltaTime);
@@ -139,4 +143,3 @@ private:
 };
 
 #endif // AUDIO_HPP
-
